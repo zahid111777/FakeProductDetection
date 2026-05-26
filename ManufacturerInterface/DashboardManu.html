@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manufacturer Dashboard | Verity</title>
+    <link rel="stylesheet" href="DashboardManu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../CommonInterface/Common_interface.html" class="nav-brand">
+                <div class="brand-icon"><i class="fas fa-shield-halved"></i></div>
+                <span class="brand-name">VERITY</span>
+            </a>
+            <div class="nav-right">
+                <span class="user-label"><i class="fas fa-industry"></i> <span id="manuNameDisplay">Manufacturer</span></span>
+                <button class="logout-btn"><i class="fas fa-right-from-bracket"></i> Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+        <div class="dashboard-container">
+            <h1>Manufacturer Dashboard</h1>
+            <p class="dash-subtitle">Register products, generate QR codes, and manage consignments.</p>
+
+            <!-- Product Form -->
+            <div class="action-row">
+                <div class="action-card">
+                    <h3><i class="fas fa-plus-circle"></i> Add New Product</h3>
+                    <div class="action-form">
+                        <input type="text" id="productName" placeholder="Enter Product Name">
+                        <button id="addProductBtn"><i class="fas fa-plus"></i> Add Product</button>
+                    </div>
+                </div>
+
+                <div class="action-card">
+                    <h3><i class="fas fa-box-open"></i> Consignment Detail</h3>
+                    <div class="action-form">
+                        <input type="text" id="searchProduct" placeholder="Enter Serial Number">
+                        <button id="viewConsignmentBtn"><i class="fas fa-magnifying-glass"></i> View Detail</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="consignmentDetails"></div>
+
+            <!-- Products Table -->
+            <div class="table-card">
+                <h3><i class="fas fa-boxes-stacked"></i> Your Products</h3>
+                <div class="table-scroll">
+                    <table class="products-table" id="productsTable">
+                        <thead>
+                            <tr>
+                                <th>Serial Number</th>
+                                <th>Name</th>
+                                <th>QR Code</th>
+                                <th>Download</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <span>&copy; 2026 Verity Inc. All rights reserved.</span>
+    </footer>
+
+    <script src="DashboardManu.js"></script>
+</body>
+</html>

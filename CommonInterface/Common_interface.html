@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detect Fake Products Instantly | Verity</title>
+    <link rel="stylesheet" href="Common_interface.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+                <span class="brand-name">VERITY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+                <li><a href="#roles">Use Cases</a></li>
+                <li><a href="#footer">Pricing</a></li>
+            </ul>
+            <a href="#roles" class="nav-cta">Get Started</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Detect Fake Products Instantly</h1>
+            <p>Scan, verify, and trust products using secure digital authentication.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="scanProductBtn">
+                    <i class="fas fa-camera"></i> Scan Product
+                </button>
+                <button class="btn btn-outline" id="loginBusinessBtn">
+                    Login as Business
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roles Section -->
+    <section class="roles-section" id="roles">
+        <h2 class="section-title">Choose Your Role to Get Started</h2>
+        <div class="roles-grid">
+            <div class="role-card">
+                <div class="role-icon admin-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Admin Panel</h3>
+                <p>Manage system, monitor activity, and oversee product verification.</p>
+                <button class="role-btn" id="adminCard">Go to Dashboard</button>
+            </div>
+            <div class="role-card featured">
+                <div class="role-icon manufacturer-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>Manufacturer Portal</h3>
+                <p>Register products, generate QR codes, and track authenticity.</p>
+                <button class="role-btn" id="manufacturerCard">Add Products</button>
+            </div>
+            <div class="role-card">
+                <div class="role-icon customer-icon">
+                    <i class="fas fa-mobile-screen-button"></i>
+                </div>
+                <h3>Customer Verification</h3>
+                <p>Scan QR codes and verify product authenticity instantly.</p>
+                <button class="role-btn" id="customerCard">Start Scanning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <h2 class="section-title">Product Features</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-link"></i>
+                </div>
+                <h3>Secure Blockchain</h3>
+                <p>Every product is registered on an immutable blockchain ledger.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-qrcode"></i>
+                </div>
+                <h3>Unique QR Codes</h3>
+                <p>Each product gets a unique QR code for instant verification.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3>Global Reach</h3>
+                <p>Verify products from anywhere in the world, anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="how-it-works" id="how-it-works">
+        <h2 class="section-title">How it Works</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Register Product</h3>
+                <p>Manufacturer registers the product with details on the platform.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Generate QR Code</h3>
+                <p>A unique QR code is generated and linked to blockchain.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Scan & Verify</h3>
+                <p>Customer scans the QR code to verify product authenticity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How it Works</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Verity Inc. All rights reserved.</span>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Common_interface.js"></script>
+</body>
+</html>

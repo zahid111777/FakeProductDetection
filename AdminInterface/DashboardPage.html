@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | Verity</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="DashboardPage.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="../CommonInterface/Common_interface.html" class="nav-brand">
+            <div class="brand-icon"><i class="fas fa-shield-halved"></i></div>
+            <span class="brand-name">VERITY</span>
+        </a>
+        <div class="admin-info">
+            <span class="admin-label"><i class="fas fa-user-shield"></i> Admin</span>
+            <button class="logout-btn"><i class="fas fa-right-from-bracket"></i> Logout</button>
+        </div>
+    </div>
+</nav>
+
+<!-- DASHBOARD LAYOUT -->
+<div class="dashboard-container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <ul>
+            <li class="active" onclick="showSection('dashboard')">
+                <i class="fas fa-chart-line"></i> Dashboard
+            </li>
+            <li onclick="showSection('create')">
+                <i class="fas fa-user-plus"></i> Create Manufacturer
+            </li>
+            <li onclick="showSection('manage')">
+                <i class="fas fa-users-gear"></i> Manage Manufacturers
+            </li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+        <!-- DASHBOARD HOME -->
+        <section id="dashboard" class="section active-section">
+            <h2>Dashboard Overview</h2>
+            <div class="cards">
+                <div class="stat-card">
+                    <div class="stat-icon total-icon"><i class="fas fa-industry"></i></div>
+                    <div class="stat-info">
+                        <p class="stat-label">Total Manufacturers</p>
+                        <p class="stat-number" id="totalCount">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon active-icon"><i class="fas fa-circle-check"></i></div>
+                    <div class="stat-info">
+                        <p class="stat-label">Active Manufacturers</p>
+                        <p class="stat-number" id="activeCount">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon disabled-icon"><i class="fas fa-circle-xmark"></i></div>
+                    <div class="stat-info">
+                        <p class="stat-label">Disabled Manufacturers</p>
+                        <p class="stat-number" id="disabledCount">0</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREATE MANUFACTURER -->
+        <section id="create" class="section">
+            <h2>Create Manufacturer Account</h2>
+            <form class="form-box" onsubmit="addManufacturer(event)">
+                <div class="input-group">
+                    <i class="fas fa-building"></i>
+                    <input type="text" placeholder="Manufacturer Name" required id="manuName">
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required id="manuEmail">
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required id="manuPassword">
+                </div>
+                <button type="submit"><i class="fas fa-plus"></i> Create Account</button>
+            </form>
+        </section>
+
+        <!-- MANAGE MANUFACTURERS -->
+        <section id="manage" class="section">
+            <h2>Manage Manufacturers</h2>
+            <div class="table-wrapper">
+                <table id="manufacturerTable">
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div class="confirm-popup" id="confirmModal">
+    <div class="popup-box">
+        <p id="confirmText">Are you sure?</p>
+        <div class="popup-actions">
+            <button class="yes-btn" id="confirmYes">Yes</button>
+            <button class="no-btn" id="confirmNo">No</button>
+        </div>
+    </div>
+</div>
+
+<!-- SUCCESS MESSAGE -->
+<div class="success-msg" id="successMsg"></div>
+
+<script src="DashboardPage.js"></script>
+</body>
+</html>

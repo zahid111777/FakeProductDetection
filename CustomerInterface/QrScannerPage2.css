@@ -1,0 +1,189 @@
+/* Scanner Content */
+.scanner-content {
+    max-width: 520px;
+    width: 100%;
+}
+
+.scanner-card {
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 8px;
+}
+
+/* QR Scanner Area */
+#qr-reader {
+    width: 100%;
+    min-height: 250px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #0f172a;
+    border: 2px dashed #334155;
+}
+
+/* Result Text Styling */
+#scan-result {
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: #fff;
+    width: 100%;
+    margin-top: 16px;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+}
+
+#end-scan-btn {
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 1000;
+}
+
+.success-msg {
+    color: #d1fae5;
+    background-color: rgba(34,197,94,0.15);
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #22c55e;
+    text-align: left;
+}
+
+.error-msg {
+    color: #fecdd3;
+    background-color: rgba(239,68,68,0.15);
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #ef4444;
+    text-align: left;
+}
+
+.loading-msg {
+    color: #fef3c7;
+    background-color: rgba(245,158,11,0.15);
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #f59e0b;
+}
+
+/* QR library button styling */
+#qr-reader button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #0ea5e9;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+#qr-reader button:hover {
+    background-color: #0284c7;
+}
+
+.camera-status {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #0ea5e9;
+    color: #fff;
+    width: 100%;
+    margin-top: 12px;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: #0284c7;
+}
+
+#qr-reader video {
+    border-radius: 10px;
+    width: 100% !important;
+}
+
+.upload-section {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.btn-upload {
+    background: #334155;
+    color: #e2e8f0;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+    width: 100%;
+    justify-content: center;
+}
+
+.btn-upload:hover {
+    background: #475569;
+}
+
+.btn-scan-again {
+    background: #0ea5e9;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    width: 100%;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.btn-scan-again:hover {
+    background: #0284c7;
+}
+
+@media (max-width: 768px) {
+    .scanner-content { padding: 0 16px; }
+    .scanner-content h1 { font-size: 1.6rem; }
+}

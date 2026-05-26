@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Product - Scanner | Verity</title>
+    <link rel="stylesheet" href="LandingPage1.css">
+    <link rel="stylesheet" href="QrScannerPage2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="../CommonInterface/Common_interface.html" class="nav-brand">
+            <div class="brand-icon"><i class="fas fa-shield-halved"></i></div>
+            <span class="brand-name">VERITY</span>
+        </a>
+    </div>
+</nav>
+
+<main class="hero">
+    <div class="hero-content scanner-content">
+        <h1><i class="fas fa-qrcode"></i> Scan Product QR Code</h1>
+        <p>Allow camera access and scan the QR code to verify authenticity.</p>
+        <div class="scanner-card">
+            <p id="camera-status" class="camera-status"><i class="fas fa-spinner fa-spin"></i> Starting camera…</p>
+            <div id="qr-reader"></div>
+            <div id="qr-reader-file" style="display:none;"></div>
+            <button id="start-scan-btn" class="btn btn-primary" style="display:none;">
+                <i class="fas fa-camera"></i> Start Camera
+            </button>
+            <div class="upload-section">
+                <label for="qr-file-input" class="btn btn-upload">
+                    <i class="fas fa-upload"></i> Upload QR Code Image
+                </label>
+                <input type="file" id="qr-file-input" accept="image/*" style="display:none;">
+            </div>
+            <div id="scan-result"></div>
+            <button id="end-scan-btn" class="btn btn-danger">
+                <i class="fas fa-xmark"></i> Exit Scanner
+            </button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <span>&copy; 2026 Verity Inc. All rights reserved.</span>
+</footer>
+
+<script src="qr-scan.js?v=2"></script>
+</body>
+</html>

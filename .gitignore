@@ -1,0 +1,69 @@
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ── Virtual environment ───────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Database ──────────────────────────────────────────────────────────
+# The database is auto-created on first run — do not commit it.
+backend/fake_product.db
+backend/fake_product.db-shm
+backend/fake_product.db-wal
+
+# ── QR codes ──────────────────────────────────────────────────────────
+# Generated at runtime — do not commit them.
+backend/qr_codes/
+
+# ── Environment variables & secrets ──────────────────────────────────
+# Contains secrets — never commit these.
+.env
+.env.*
+.env.local
+.env.*.local
+backend/.env
+**/secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+secret_key*
+api_key*
+private_key*
+
+# ── Copilot / AI prompt files ─────────────────────────────────────────
+code_explainer.md
+copilot-prompt.md
+copilot prompt.md
+*.prompt.md
+.github/copilot-instructions.md
+
+# ── Logs ─────────────────────────────────────────────────────────────
+*.log
+*.log.*
+
+# ── OS files ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── VS Code ───────────────────────────────────────────────────────────
+.vscode/
+
+# ── Node (old backend — not used) ────────────────────────────────────
+FakeProSysBackend/node_modules/
+DOCUMENTATION.md*

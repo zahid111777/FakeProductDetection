@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #0f172a;
+}
+
+/* Navbar */
+.navbar {
+    background: #0f172a;
+    padding: 0 5%;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: 64px;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.brand-icon { color: #38bdf8; font-size: 1.6rem; }
+
+.brand-name {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+/* Hero */
+.hero {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-bg-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(56,189,248,0.12) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(34,197,94,0.08) 0%, transparent 50%);
+    opacity: 0.8;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 0%, #0f172a 70%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    padding: 60px 20px;
+}
+
+.hero-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    background: rgba(14,165,233,0.15);
+    color: #0ea5e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-size: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    color: #94a3b8;
+    margin-bottom: 36px;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    padding: 14px 36px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: all 0.25s;
+}
+
+.btn-primary {
+    background: #0ea5e9;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #0284c7;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 5%;
+    color: #64748b;
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.2rem; }
+}
